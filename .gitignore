@@ -1,0 +1,36 @@
+# === Python ===
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+*.egg
+
+# === Node.js ===
+node_modules/
+dist/
+build/
+coverage/
+
+# === IDEs ===
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# === Environment ===
+.env
+.env.local
+.env.*
+!.env.example
+
+# === Project specific ===
+backend/data.db
+backend/uploads/
+scripts/队伍账号密码.csv
+scripts/'创新杯'比赛报名信息填写.xlsx
+
+# === Logs ===
+*.log
+npm-debug.log*
